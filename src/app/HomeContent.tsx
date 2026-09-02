@@ -27,9 +27,9 @@ const NetworkCanvas = dynamic(
 const featured = services.slice(0, 9);
 
 const partners = [
-  { name: "Rashida Adenwala", role: "Founder Partner", img: partner1, pos: "object-center" },
-  { name: "Ramakrishna Gupta Racharla", role: "Senior Partner", img: partner2, pos: "object-[80%_center]" },
-  { name: "B. Bhavani Raj", role: "Partner", img: partner3, pos: "object-center" },
+  { name: "Rashida Adenwala", role: "Founder Partner", img: partner1 },
+  { name: "Ramakrishna Gupta Racharla", role: "Senior Partner", img: partner2 },
+  { name: "B. Bhavani Raj", role: "Partner", img: partner3 },
 ];
 
 const introSlides = [
@@ -201,25 +201,28 @@ export function HomeContent() {
               Senior counsel and managing partners whose judgment shapes every engagement.
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16">
             {partners.map((p) => (
-              <div key={p.name} className="group">
-                <div className="relative aspect-[4/5] overflow-hidden bg-muted">
-                  <Image
-                    src={p.img}
-                    alt={p.name}
-                    placeholder="blur"
-                    className={`h-full w-full object-cover transition-all duration-[1200ms] ease-out group-hover:scale-[1.02] ${p.pos}`}
-                  />
-                </div>
-                <div className="mt-5 flex items-start justify-between">
-                  <div>
-                    <p className="text-[10px] uppercase tracking-[0.25em] text-muted-foreground">{p.role}</p>
-                    <h3 className="font-display text-2xl mt-1">{p.name}</h3>
+              <article key={p.name} className="group flex flex-col items-center text-center">
+                <div className="relative mx-auto w-[min(100%,320px)]">
+                  <div className="rounded-full border-2 border-accent/85 p-[8px] transition-colors duration-500 group-hover:border-accent">
+                    <div className="rounded-full border border-foreground/15 bg-secondary p-[5px]">
+                      <div className="relative aspect-square overflow-hidden rounded-full bg-muted">
+                        <Image
+                          src={p.img}
+                          alt={p.name}
+                          placeholder="blur"
+                          className="h-full w-full rounded-full object-cover object-[center_18%] transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"
+                        />
+                      </div>
+                    </div>
                   </div>
-                  <ArrowUpRight className="h-4 w-4 mt-2 opacity-40 group-hover:opacity-100 transition-opacity" />
                 </div>
-              </div>
+                <div className="mt-7 max-w-[320px]">
+                  <p className="text-[10px] uppercase tracking-[0.25em] text-accent">{p.role}</p>
+                  <h3 className="font-display text-2xl mt-2 text-balance">{p.name}</h3>
+                </div>
+              </article>
             ))}
           </div>
         </div>

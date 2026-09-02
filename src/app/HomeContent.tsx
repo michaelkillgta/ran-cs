@@ -51,7 +51,7 @@ export function HomeContent() {
   return (
     <SiteLayout>
       {/* HERO */}
-      <section className="relative min-h-[100svh] flex items-end overflow-hidden bg-background pt-16">
+      <section className="relative min-h-[100svh] flex items-end overflow-hidden bg-background pt-20 lg:pt-28">
         <NetworkCanvas />
         <div className="absolute inset-0 bg-gradient-to-b from-background/0 via-background/0 to-background pointer-events-none" />
 
@@ -68,16 +68,16 @@ export function HomeContent() {
             <p className="lg:col-span-6 text-base lg:text-lg text-muted-foreground max-w-xl text-balance">
               Defining Trustworthiness and Lasting Relationships
             </p>
-            <div className="lg:col-span-6 flex flex-wrap gap-3 lg:justify-end">
+            <div className="lg:col-span-6 flex flex-col sm:flex-row flex-wrap gap-3 lg:justify-end">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 text-xs uppercase tracking-[0.18em] hover:bg-accent hover:text-accent-foreground hover:gap-3 transition-all duration-300"
+                className="inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-6 py-3 text-xs uppercase tracking-[0.18em] hover:bg-accent hover:text-accent-foreground hover:gap-3 transition-all duration-300"
               >
                 Initiate Consultation <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link
                 href="/what-we-do"
-                className="inline-flex items-center gap-2 border border-primary px-6 py-3 text-xs uppercase tracking-[0.18em] hover:bg-accent hover:border-accent hover:text-accent-foreground transition-all duration-300"
+                className="inline-flex items-center justify-center gap-2 border border-primary px-6 py-3 text-xs uppercase tracking-[0.18em] hover:bg-accent hover:border-accent hover:text-accent-foreground transition-all duration-300"
               >
                 Explore Practice
               </Link>
@@ -87,7 +87,7 @@ export function HomeContent() {
       </section>
 
       {/* INTRO */}
-      <section className="mx-auto max-w-[1400px] px-6 lg:px-10 py-28 lg:py-40">
+      <section className="mx-auto max-w-[1400px] px-6 lg:px-10 py-16 sm:py-28 lg:py-40">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
           <div className="lg:col-span-5">
             <div className="aspect-[4/5] overflow-hidden bg-muted relative">
@@ -109,7 +109,7 @@ export function HomeContent() {
             <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-6">
               — Over 30 years since the inception of R&amp;A Associates
             </p>
-            <h2 className="font-display text-4xl lg:text-6xl leading-[1.05] text-balance">
+            <h2 className="font-display text-3xl sm:text-4xl lg:text-6xl leading-[1.05] text-balance">
               An integrated firm built around one quiet promise — substance over noise.
             </h2>
             <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-8 text-[15px] leading-relaxed text-muted-foreground">
@@ -131,9 +131,11 @@ export function HomeContent() {
                 { k: "150+", v: "Years of collective experience" },
                 { k: "4", v: "Offices across India" },
               ].map((s) => (
-                <div key={s.k} className="bg-background p-6">
-                  <p className="font-display text-4xl">{s.k}</p>
-                  <p className="mt-2 text-xs uppercase tracking-[0.15em] text-muted-foreground">{s.v}</p>
+                <div key={s.k} className="bg-background p-3 sm:p-6">
+                  <p className="font-display text-2xl sm:text-4xl">{s.k}</p>
+                  <p className="mt-2 text-[9px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.15em] text-muted-foreground leading-snug">
+                    {s.v}
+                  </p>
                 </div>
               ))}
             </div>
@@ -142,7 +144,7 @@ export function HomeContent() {
       </section>
 
       {/* MISSION & VISION editorial band */}
-      <section className="relative bg-[oklch(0.18_0.03_265)] text-[oklch(0.92_0.005_250)] py-28">
+      <section className="relative bg-[oklch(0.18_0.03_265)] text-[oklch(0.92_0.005_250)] py-16 sm:py-28">
         <div className="mx-auto max-w-[1400px] px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-2 gap-16">
           {[
             { k: "Our Mission", v: "To consistently deliver outstanding service to our clients, provide fulfilling careers and professional satisfaction to our people, and achieve financial success — so that we can grow and reward ourselves with prosperity." },
@@ -159,13 +161,13 @@ export function HomeContent() {
       </section>
 
       {/* SERVICES */}
-      <section className="mx-auto max-w-[1400px] px-6 lg:px-10 py-28 lg:py-40">
+      <section className="mx-auto max-w-[1400px] px-6 lg:px-10 py-16 sm:py-28 lg:py-40">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
           <div>
             <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">
               — Bouquet of Services
             </p>
-            <h2 className="font-display text-4xl lg:text-6xl text-balance max-w-3xl">
+            <h2 className="font-display text-3xl sm:text-4xl lg:text-6xl text-balance max-w-3xl">
               A full spectrum of corporate counsel, refined over thirty years.
             </h2>
           </div>
@@ -188,16 +190,16 @@ export function HomeContent() {
       </section>
 
       {/* TOP BRASS */}
-      <section className="bg-secondary py-28 lg:py-36">
+      <section className="bg-secondary py-16 sm:py-28 lg:py-36">
         <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
-          <div className="flex items-end justify-between mb-14">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-14">
             <div>
               <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">
                 — The Top Brass
               </p>
-              <h2 className="font-display text-4xl lg:text-6xl">Stewardship.</h2>
+              <h2 className="font-display text-3xl sm:text-4xl lg:text-6xl">Stewardship.</h2>
             </div>
-            <p className="hidden md:block max-w-sm text-sm text-muted-foreground">
+            <p className="max-w-sm text-sm text-muted-foreground">
               Senior counsel and managing partners whose judgment shapes every engagement.
             </p>
           </div>
@@ -229,12 +231,12 @@ export function HomeContent() {
       </section>
 
       {/* CLIENTS strip */}
-      <section className="border-y border-border py-20 bg-secondary/35">
+      <section className="border-y border-border py-14 sm:py-20 bg-secondary/35">
         <div className="mx-auto max-w-[1200px] px-6">
-          <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground text-center mb-12">
+          <p className="text-[10px] uppercase tracking-[0.3em] text-foreground/70 text-center mb-8 sm:mb-12">
             — Trusted by Leading Enterprises &amp; Partners
           </p>
-          <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 gap-x-1 gap-y-2 items-center justify-items-center">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-x-3 gap-y-4 sm:gap-x-6 sm:gap-y-6 items-center justify-items-center">
             {[
               { name: "ADP", logo: "/Partners/ADP.png" },
               { name: "Alimak Hek", logo: "/Partners/Alimak-hek.png" },
@@ -271,11 +273,14 @@ export function HomeContent() {
               { name: "T-Hub", logo: "/Partners/t-hub.png" },
               { name: "TV9", logo: "/Partners/tv9.png" },
             ].map((p) => (
-              <div key={p.name} className="flex items-center justify-center h-24 w-full -mx-8 -my-4 transition-transform duration-300 hover:scale-110 hover:z-10">
+              <div
+                key={p.name}
+                className="flex h-16 w-full max-w-[10.5rem] items-center justify-center px-1 sm:h-[4.5rem] sm:max-w-[12rem]"
+              >
                 <img
                   src={p.logo}
                   alt={`${p.name} logo`}
-                  className="max-h-full max-w-full object-contain"
+                  className="max-h-12 w-auto max-w-full object-contain mix-blend-multiply sm:max-h-14"
                   loading="lazy"
                 />
               </div>
@@ -285,23 +290,24 @@ export function HomeContent() {
       </section>
 
       {/* CTA */}
-      <section className="relative overflow-hidden min-h-[400px] flex items-center justify-center">
+      <section className="relative overflow-hidden min-h-[280px] sm:min-h-[400px] flex items-center justify-center">
         <Image
           src={boardroom}
           alt=""
           placeholder="blur"
           className="absolute inset-0 h-full w-full object-cover object-top opacity-50"
         />
-        <div className="relative z-10 mx-auto max-w-[1400px] px-6 lg:px-10 py-32 lg:py-40 text-center">
-          <h2 className="font-display text-5xl lg:text-7xl text-balance">
+        <div className="absolute inset-0 bg-gradient-to-b from-background/70 via-background/65 to-background/85" />
+        <div className="relative z-10 mx-auto max-w-[1400px] px-6 lg:px-10 py-20 sm:py-32 lg:py-40 text-center">
+          <h2 className="font-display text-3xl sm:text-5xl lg:text-7xl text-balance">
             A first conversation, in confidence.
           </h2>
-          <p className="mt-6 text-muted-foreground max-w-xl mx-auto">
+          <p className="mt-6 text-sm sm:text-base text-foreground/80 max-w-xl mx-auto">
             Tell us about the matter at hand. A senior partner will respond within one business day.
           </p>
           <Link
             href="/contact"
-            className="mt-10 inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-4 text-xs uppercase tracking-[0.2em] hover:bg-accent hover:text-accent-foreground hover:gap-3 transition-all duration-300"
+            className="mt-10 inline-flex w-full sm:w-auto items-center justify-center gap-2 bg-primary text-primary-foreground px-8 py-4 text-xs uppercase tracking-[0.2em] hover:bg-accent hover:text-accent-foreground hover:gap-3 transition-all duration-300"
           >
             Initiate Consultation <ArrowRight className="h-4 w-4" />
           </Link>

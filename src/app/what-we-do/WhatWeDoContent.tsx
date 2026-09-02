@@ -72,7 +72,7 @@ export function WhatWeDoContent() {
       {/* ─── 1. HERO ───────────────────────────────────────────────── */}
       <section
         ref={heroRef}
-        className="relative pt-36 lg:pt-48 pb-28 overflow-hidden border-b border-border"
+        className="relative pt-28 lg:pt-56 pb-20 sm:pb-28 overflow-hidden border-b border-border"
       >
         {/* Subtle background grid */}
         <div

@@ -32,14 +32,14 @@ export function Nav() {
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 overflow-visible transition-all duration-300 ${
-        scrolled
-          ? "bg-background/95 backdrop-blur-xl border-b border-border shadow-[0_10px_28px_-20px_rgba(21,36,78,0.45)]"
-          : "bg-background border-b border-border/80"
+      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
+        scrolled || open
+          ? "backdrop-blur-xl bg-background/75 border-b border-border"
+          : "bg-transparent"
       }`}
     >
-      <div className="mx-auto flex h-16 max-w-[1400px] items-center justify-between gap-3 px-4 sm:h-[4.5rem] sm:px-6 lg:h-[5.5rem] lg:px-10">
-        <div className="min-w-0 self-center lg:self-start lg:pt-2">
+      <div className="mx-auto flex h-16 max-w-[1400px] items-center justify-between gap-3 px-4 sm:px-6 lg:h-[4.5rem] lg:px-10">
+        <div className="min-w-0">
           <Logo />
         </div>
         <nav className="hidden lg:flex items-center gap-1">

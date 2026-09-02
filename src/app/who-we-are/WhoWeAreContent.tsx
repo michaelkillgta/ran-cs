@@ -40,7 +40,7 @@ export function WhoWeAreContent() {
 
   return (
     <SiteLayout>
-      <section className="pt-28 lg:pt-56 pb-20 border-b border-border">
+      <section className="pt-32 lg:pt-40 pb-20 border-b border-border">
         <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
           <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-6">— The Firm</p>
           <h1 className="font-display text-4xl sm:text-5xl lg:text-8xl leading-[1] text-balance max-w-5xl">
@@ -75,7 +75,7 @@ export function WhoWeAreContent() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           {/* Sticky nav */}
           <aside className="lg:col-span-3">
-            <div className="lg:sticky lg:top-36">
+            <div className="lg:sticky lg:top-28">
               <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-6">— Index</p>
               <ul className="flex lg:flex-col gap-1 overflow-x-auto">
                 {sections.map((s, i) => {

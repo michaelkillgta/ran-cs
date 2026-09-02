@@ -9,7 +9,7 @@ export default function Contact() {
 
   return (
     <SiteLayout>
-      <section className="pt-28 lg:pt-56 pb-24 mx-auto max-w-[1400px] px-6 lg:px-10">
+      <section className="pt-32 lg:pt-40 pb-24 mx-auto max-w-[1400px] px-6 lg:px-10">
         <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-6">— Initiate Consultation</p>
         <h1 className="font-display text-4xl sm:text-5xl lg:text-8xl leading-[1] text-balance max-w-4xl">
           A first conversation, <span className="italic text-foreground/70">in confidence.</span>

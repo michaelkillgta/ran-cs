@@ -51,7 +51,7 @@ export function HomeContent() {
   return (
     <SiteLayout>
       {/* HERO */}
-      <section className="relative min-h-[100svh] flex items-end overflow-hidden bg-background pt-20 lg:pt-28">
+      <section className="relative min-h-[100svh] flex items-end overflow-hidden bg-background pt-16">
         <NetworkCanvas />
         <div className="absolute inset-0 bg-gradient-to-b from-background/0 via-background/0 to-background pointer-events-none" />
 

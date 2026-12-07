@@ -4,7 +4,7 @@ import type { ServiceCategory } from "@/lib/services";
 
 const categoryColors: Record<ServiceCategory, string> = {
   "Corporate Secretarial": "bg-blue-50 text-blue-700 border-blue-200",
-  "Investments": "bg-amber-50 text-amber-700 border-amber-200",
+  Investments: "bg-amber-50 text-amber-700 border-amber-200",
   "Legal Representation": "bg-slate-100 text-slate-600 border-slate-200",
 };
 
@@ -44,9 +44,7 @@ export function ServiceCard({
 
       {/* Content */}
       <h3 className="text-base font-medium leading-snug text-balance mb-3">{title}</h3>
-      {desc && (
-        <p className="text-sm text-muted-foreground leading-relaxed flex-1">{desc}</p>
-      )}
+      {desc && <p className="text-sm text-muted-foreground leading-relaxed flex-1">{desc}</p>}
 
       {/* Category badge */}
       {category && (

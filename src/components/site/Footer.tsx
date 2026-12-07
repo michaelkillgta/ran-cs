@@ -4,10 +4,26 @@ import { useState } from "react";
 import { ArrowRight, Check } from "lucide-react";
 
 const offices = [
-  { city: "Hyderabad", note: "Head Office", lines: ["T 202, Technopolis, 1-10-74/B", "Chikoti Gardens, Begumpet - 500016"] },
-  { city: "Gurgaon", note: "North India", lines: ["#451, City Cooperative Society", "Sector 55, Gurgaon - 122011"] },
-  { city: "Mumbai", note: "Western Region", lines: ["C-13, Modinagar, Mathuradas Rd", "Kandivali West, Mumbai - 400067"] },
-  { city: "Chennai", note: "Southern Region", lines: ["T16, B Block, ICIPL Amora Apts", "Manapakkam, Chennai - 600125"] },
+  {
+    city: "Hyderabad",
+    note: "Head Office",
+    lines: ["T 202, Technopolis, 1-10-74/B", "Chikoti Gardens, Begumpet - 500016"],
+  },
+  {
+    city: "Gurgaon",
+    note: "North India",
+    lines: ["#451, City Cooperative Society", "Sector 55, Gurgaon - 122011"],
+  },
+  {
+    city: "Mumbai",
+    note: "Western Region",
+    lines: ["C-13, Modinagar, Mathuradas Rd", "Kandivali West, Mumbai - 400067"],
+  },
+  {
+    city: "Chennai",
+    note: "Southern Region",
+    lines: ["T16, B Block, ICIPL Amora Apts", "Manapakkam, Chennai - 600125"],
+  },
 ];
 
 export function Footer() {
@@ -33,7 +49,9 @@ export function Footer() {
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 py-16 border-b border-white/10">
           <div className="lg:col-span-1">
-            <p className="text-[10px] uppercase tracking-[0.25em] text-white/40">R&amp;A Associates</p>
+            <p className="text-[10px] uppercase tracking-[0.25em] text-white/40">
+              R&amp;A Associates
+            </p>
             <h3 className="mt-3 font-display text-3xl text-white text-balance">
               Excellence, incorporated for three decades.
             </h3>
@@ -41,7 +59,9 @@ export function Footer() {
 
           <div className="grid grid-cols-2 gap-8 text-sm">
             <div>
-              <p className="text-[10px] uppercase tracking-[0.25em] text-white/40 mb-4">WHO WE ARE</p>
+              <p className="text-[10px] uppercase tracking-[0.25em] text-white/40 mb-4">
+                WHO WE ARE
+              </p>
               <ul className="space-y-2 text-white/70">
                 <li>Who We Are</li>
                 <li>Our Team</li>
@@ -50,7 +70,9 @@ export function Footer() {
               </ul>
             </div>
             <div>
-              <p className="text-[10px] uppercase tracking-[0.25em] text-white/40 mb-4">KNOWLEDGE CENTER</p>
+              <p className="text-[10px] uppercase tracking-[0.25em] text-white/40 mb-4">
+                KNOWLEDGE CENTER
+              </p>
               <ul className="space-y-2 text-white/70">
                 <li>Newsletters</li>
                 <li>Briefs</li>
@@ -61,10 +83,10 @@ export function Footer() {
           </div>
 
           <div>
-            <p className="text-[10px] uppercase tracking-[0.25em] text-white/40 mb-4">Subscribe Now</p>
-            <p className="text-sm text-white/60 mb-5">
-              Get the latest updates in your inbox
+            <p className="text-[10px] uppercase tracking-[0.25em] text-white/40 mb-4">
+              Subscribe Now
             </p>
+            <p className="text-sm text-white/60 mb-5">Get the latest updates in your inbox</p>
             <form
               onSubmit={(e) => {
                 e.preventDefault();

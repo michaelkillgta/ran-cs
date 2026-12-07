@@ -3,10 +3,12 @@ import { HomeContent } from "./HomeContent";
 
 export const metadata: Metadata = {
   title: "R&A Associates — Excellence Incorporated",
-  description: "Integrated Corporate Secretarial & Legal Services. Architecting trust, governance, and lasting corporate relationships for over 30 years.",
+  description:
+    "Integrated Corporate Secretarial & Legal Services. Architecting trust, governance, and lasting corporate relationships for over 30 years.",
   openGraph: {
     title: "R&A Associates — Excellence Incorporated",
-    description: "Three decades of architecting trust, governance and lasting corporate relationships.",
+    description:
+      "Three decades of architecting trust, governance and lasting corporate relationships.",
   },
 };
 

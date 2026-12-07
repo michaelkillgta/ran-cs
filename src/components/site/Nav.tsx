@@ -48,11 +48,15 @@ export function Nav() {
               key={it.to}
               href={it.to}
               className={`group relative px-4 py-2 text-[15px] transition-colors ${
-                pathname === it.to ? "text-foreground font-medium" : "text-foreground/80 hover:text-foreground"
+                pathname === it.to
+                  ? "text-foreground font-medium"
+                  : "text-foreground/80 hover:text-foreground"
               }`}
             >
               {it.label}
-              <span className={`pointer-events-none absolute left-4 right-4 -bottom-0.5 h-0.5 bg-accent origin-left transition-transform duration-300 ${pathname === it.to ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"}`} />
+              <span
+                className={`pointer-events-none absolute left-4 right-4 -bottom-0.5 h-0.5 bg-accent origin-left transition-transform duration-300 ${pathname === it.to ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"}`}
+              />
             </Link>
           ))}
         </nav>

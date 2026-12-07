@@ -96,7 +96,7 @@ export function NetworkCanvas() {
     const tick = (t: number) => {
       group.rotation.y += 0.0015;
       group.rotation.x += (target.y - group.rotation.x) * 0.02;
-      group.rotation.z += ((-target.x) - group.rotation.z) * 0.02;
+      group.rotation.z += (-target.x - group.rotation.z) * 0.02;
       const s = 1 + Math.sin(t * 0.0004) * 0.02;
       group.scale.setScalar(s);
       renderer.render(scene, camera);

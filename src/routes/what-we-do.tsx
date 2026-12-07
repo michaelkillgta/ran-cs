@@ -5,8 +5,21 @@ import { SiteLayout } from "@/components/site/SiteLayout";
 import { ServiceCard } from "@/components/site/ServiceCard";
 import { services, industries, type ServiceCategory } from "@/lib/services";
 import {
-  Hotel, Banknote, GraduationCap, Zap, MonitorSmartphone, HeartPulse,
-  Wheat, Film, ShoppingBag, TrainFront, Shield, Factory, Radio, Settings2, Swords,
+  Hotel,
+  Banknote,
+  GraduationCap,
+  Zap,
+  MonitorSmartphone,
+  HeartPulse,
+  Wheat,
+  Film,
+  ShoppingBag,
+  TrainFront,
+  Shield,
+  Factory,
+  Radio,
+  Settings2,
+  Swords,
   type LucideIcon,
 } from "lucide-react";
 
@@ -14,9 +27,17 @@ export const Route = createFileRoute("/what-we-do")({
   head: () => ({
     meta: [
       { title: "What We Do — R&A Associates" },
-      { name: "description", content: "An interactive directory of fifteen corporate, secretarial, investment and legal services delivered by R&A Associates." },
+      {
+        name: "description",
+        content:
+          "An interactive directory of fifteen corporate, secretarial, investment and legal services delivered by R&A Associates.",
+      },
       { property: "og:title", content: "What We Do — R&A Associates" },
-      { property: "og:description", content: "Fifteen practice areas across corporate secretarial, investments and legal representation." },
+      {
+        property: "og:description",
+        content:
+          "Fifteen practice areas across corporate secretarial, investments and legal representation.",
+      },
     ],
   }),
   component: WhatWeDo,
@@ -30,8 +51,21 @@ const filters: ("All" | ServiceCategory)[] = [
 ];
 
 const industryIcons: LucideIcon[] = [
-  Hotel, Banknote, GraduationCap, Zap, MonitorSmartphone, HeartPulse,
-  Wheat, Film, ShoppingBag, TrainFront, Shield, Factory, Radio, Settings2, Swords,
+  Hotel,
+  Banknote,
+  GraduationCap,
+  Zap,
+  MonitorSmartphone,
+  HeartPulse,
+  Wheat,
+  Film,
+  ShoppingBag,
+  TrainFront,
+  Shield,
+  Factory,
+  Radio,
+  Settings2,
+  Swords,
 ];
 
 function WhatWeDo() {
@@ -62,14 +96,15 @@ function WhatWeDo() {
             — Practice
           </p>
           <h1 className="font-display text-5xl lg:text-8xl leading-[1] text-balance max-w-5xl">
-            What we do, <span className="italic text-foreground/70">in service of best practice.</span>
+            What we do,{" "}
+            <span className="italic text-foreground/70">in service of best practice.</span>
           </h1>
           <p className="mt-10 max-w-2xl text-lg text-muted-foreground">
-            All companies incorporated in India are required to comply with various
-            provisions of the Companies Act 2013, and obtain licences, certificates
-            and approvals from several regulatory authorities. We advise a broad
-            spectrum of companies — from closely held start-ups to publicly listed
-            enterprises — on issues spanning corporate, securities and allied laws.
+            All companies incorporated in India are required to comply with various provisions of
+            the Companies Act 2013, and obtain licences, certificates and approvals from several
+            regulatory authorities. We advise a broad spectrum of companies — from closely held
+            start-ups to publicly listed enterprises — on issues spanning corporate, securities and
+            allied laws.
           </p>
         </div>
       </section>
@@ -110,7 +145,9 @@ function WhatWeDo() {
         <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
           <div className="flex items-end justify-between mb-14">
             <div>
-              <p className="text-[10px] uppercase tracking-[0.3em] text-white/40 mb-4">— Industries Served</p>
+              <p className="text-[10px] uppercase tracking-[0.3em] text-white/40 mb-4">
+                — Industries Served
+              </p>
               <h2 className="font-display text-4xl lg:text-6xl">Sectors we know intimately.</h2>
             </div>
           </div>
@@ -123,7 +160,10 @@ function WhatWeDo() {
                   key={label}
                   className="group relative border-b border-r border-white/10 p-6 lg:p-8 min-h-[140px] flex flex-col justify-between hover:bg-white/[0.03] transition-colors"
                 >
-                  <Icon className="h-5 w-5 text-white/60 group-hover:text-white transition-colors" strokeWidth={1.25} />
+                  <Icon
+                    className="h-5 w-5 text-white/60 group-hover:text-white transition-colors"
+                    strokeWidth={1.25}
+                  />
                   <p className="mt-6 text-sm text-white/90 leading-snug">{label}</p>
                 </div>
               );

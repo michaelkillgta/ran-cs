@@ -21,7 +21,7 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 // Dynamically import NetworkCanvas to disable SSR for WebGL/Three.js rendering
 const NetworkCanvas = dynamic(
   () => import("@/components/site/NetworkCanvas").then((mod) => mod.NetworkCanvas),
-  { ssr: false }
+  { ssr: false },
 );
 
 const featured = services.slice(0, 9);
@@ -61,8 +61,12 @@ export function HomeContent() {
             Est. 1996 · Hyderabad · India
           </div>
           <h1 className="font-display text-[clamp(3rem,9vw,9rem)] leading-[0.95] font-medium text-balance">
-            <SplitReveal as="span" className="block">Excellence</SplitReveal>
-            <SplitReveal as="span" delay={0.15} className="block italic text-accent">Incorporated.</SplitReveal>
+            <SplitReveal as="span" className="block">
+              Excellence
+            </SplitReveal>
+            <SplitReveal as="span" delay={0.15} className="block italic text-accent">
+              Incorporated.
+            </SplitReveal>
           </h1>
           <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
             <p className="lg:col-span-6 text-base lg:text-lg text-muted-foreground max-w-xl text-balance">
@@ -114,14 +118,14 @@ export function HomeContent() {
             </h2>
             <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-8 text-[15px] leading-relaxed text-muted-foreground">
               <p>
-                Established in 1996, R&amp;A Associates is an integrated Corporate Secretarial
-                &amp; Legal Services firm offering a one-stop solution for all corporate
-                compliances and legal requirements.
+                Established in 1996, R&amp;A Associates is an integrated Corporate Secretarial &amp;
+                Legal Services firm offering a one-stop solution for all corporate compliances and
+                legal requirements.
               </p>
               <p>
-                Headquartered in Hyderabad with branches in Gurgaon, Chennai and Mumbai,
-                the firm has stood at the forefront of the corporate legal services sector —
-                with a core team of over 150 years of collective experience.
+                Headquartered in Hyderabad with branches in Gurgaon, Chennai and Mumbai, the firm
+                has stood at the forefront of the corporate legal services sector — with a core team
+                of over 150 years of collective experience.
               </p>
             </div>
 
@@ -147,8 +151,14 @@ export function HomeContent() {
       <section className="relative bg-[oklch(0.18_0.03_265)] text-[oklch(0.92_0.005_250)] py-16 sm:py-28">
         <div className="mx-auto max-w-[1400px] px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-2 gap-16">
           {[
-            { k: "Our Mission", v: "To consistently deliver outstanding service to our clients, provide fulfilling careers and professional satisfaction to our people, and achieve financial success — so that we can grow and reward ourselves with prosperity." },
-            { k: "Our Vision", v: "To play a wider role in implementing robust control mechanisms that facilitate proper compliance — in accordance with the ever-changing regulations of this country." },
+            {
+              k: "Our Mission",
+              v: "To consistently deliver outstanding service to our clients, provide fulfilling careers and professional satisfaction to our people, and achieve financial success — so that we can grow and reward ourselves with prosperity.",
+            },
+            {
+              k: "Our Vision",
+              v: "To play a wider role in implementing robust control mechanisms that facilitate proper compliance — in accordance with the ever-changing regulations of this country.",
+            },
           ].map((b) => (
             <div key={b.k}>
               <p className="text-[10px] uppercase tracking-[0.3em] text-white/40 mb-6">{b.k}</p>
@@ -262,7 +272,10 @@ export function HomeContent() {
               { name: "Cognigix", logo: "/Partners/cognigix.png" },
               { name: "Connect India", logo: "/Partners/connectindia.png" },
               { name: "Hyundai", logo: "/Partners/hyundai.png" },
-              { name: "Manthan International School", logo: "/Partners/manthan-international-school.png" },
+              {
+                name: "Manthan International School",
+                logo: "/Partners/manthan-international-school.png",
+              },
               { name: "Medplus", logo: "/Partners/medplus.png" },
               { name: "My Home Group", logo: "/Partners/my-home-group.png" },
               { name: "NCL Group", logo: "/Partners/ncl-group.png" },

@@ -6,9 +6,23 @@ import { SiteLayout } from "@/components/site/SiteLayout";
 import { ServiceCard } from "@/components/site/ServiceCard";
 import { services, industries, type ServiceCategory } from "@/lib/services";
 import {
-  Hotel, Banknote, GraduationCap, Zap, MonitorSmartphone, HeartPulse,
-  Wheat, Film, ShoppingBag, TrainFront, Shield, Factory, Radio, Settings2, Swords,
-  ArrowRight, type LucideIcon,
+  Hotel,
+  Banknote,
+  GraduationCap,
+  Zap,
+  MonitorSmartphone,
+  HeartPulse,
+  Wheat,
+  Film,
+  ShoppingBag,
+  TrainFront,
+  Shield,
+  Factory,
+  Radio,
+  Settings2,
+  Swords,
+  ArrowRight,
+  type LucideIcon,
 } from "lucide-react";
 import Link from "next/link";
 
@@ -20,8 +34,21 @@ const filters: ("All" | ServiceCategory)[] = [
 ];
 
 const industryIcons: LucideIcon[] = [
-  Hotel, Banknote, GraduationCap, Zap, MonitorSmartphone, HeartPulse,
-  Wheat, Film, ShoppingBag, TrainFront, Shield, Factory, Radio, Settings2, Swords,
+  Hotel,
+  Banknote,
+  GraduationCap,
+  Zap,
+  MonitorSmartphone,
+  HeartPulse,
+  Wheat,
+  Film,
+  ShoppingBag,
+  TrainFront,
+  Shield,
+  Factory,
+  Radio,
+  Settings2,
+  Swords,
 ];
 
 const stats = [
@@ -68,7 +95,6 @@ export function WhatWeDoContent() {
 
   return (
     <SiteLayout>
-
       {/* ─── 1. HERO ───────────────────────────────────────────────── */}
       <section
         ref={heroRef}
@@ -90,11 +116,17 @@ export function WhatWeDoContent() {
           <div className="grid lg:grid-cols-[1fr_1fr] gap-16 lg:gap-24 items-end">
             {/* Left: headline */}
             <div>
-              <p data-hero className="text-[10px] uppercase tracking-[0.35em] text-muted-foreground mb-6 flex items-center gap-3">
+              <p
+                data-hero
+                className="text-[10px] uppercase tracking-[0.35em] text-muted-foreground mb-6 flex items-center gap-3"
+              >
                 <span className="inline-block w-8 h-px bg-muted-foreground/40" />
                 Practice Areas
               </p>
-              <h1 data-hero className="font-display text-5xl lg:text-7xl xl:text-8xl leading-[0.95] text-balance">
+              <h1
+                data-hero
+                className="font-display text-5xl lg:text-7xl xl:text-8xl leading-[0.95] text-balance"
+              >
                 What we do,{" "}
                 <em className="not-italic text-foreground/50 block mt-2">in service of</em>
                 <span className="relative inline-block">
@@ -179,8 +211,7 @@ export function WhatWeDoContent() {
         <div
           className="pointer-events-none absolute inset-0 opacity-[0.04]"
           style={{
-            backgroundImage:
-              "radial-gradient(circle, white 1px, transparent 1px)",
+            backgroundImage: "radial-gradient(circle, white 1px, transparent 1px)",
             backgroundSize: "32px 32px",
           }}
         />
@@ -195,8 +226,7 @@ export function WhatWeDoContent() {
               <span className="inline-block w-6 h-px bg-white/20" />
             </p>
             <h2 className="font-display text-4xl lg:text-5xl text-white">
-              Trusted across{" "}
-              <span className="italic text-white/60">multiple disciplines.</span>
+              Trusted across <span className="italic text-white/60">multiple disciplines.</span>
             </h2>
           </div>
 
@@ -244,13 +274,12 @@ export function WhatWeDoContent() {
                 Industries Served
               </p>
               <h2 className="font-display text-4xl lg:text-6xl leading-[1.05]">
-                Sectors we know{" "}
-                <span className="italic text-white/50">intimately.</span>
+                Sectors we know <span className="italic text-white/50">intimately.</span>
               </h2>
             </div>
             <p className="lg:max-w-sm text-sm text-white/50 leading-relaxed lg:text-right">
-              Our practice spans 15 sectors — from emerging technology and financial
-              institutions to manufacturing, defence, and non-profit organisations.
+              Our practice spans 15 sectors — from emerging technology and financial institutions to
+              manufacturing, defence, and non-profit organisations.
             </p>
           </div>
 
@@ -329,7 +358,6 @@ export function WhatWeDoContent() {
           </div>
         </div>
       </section>
-
     </SiteLayout>
   );
 }

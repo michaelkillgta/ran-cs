@@ -15,9 +15,17 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "R&A Associates — Excellence Incorporated" },
-      { name: "description", content: "Integrated Corporate Secretarial & Legal Services. Architecting trust, governance, and lasting corporate relationships for over 30 years." },
+      {
+        name: "description",
+        content:
+          "Integrated Corporate Secretarial & Legal Services. Architecting trust, governance, and lasting corporate relationships for over 30 years.",
+      },
       { property: "og:title", content: "R&A Associates — Excellence Incorporated" },
-      { property: "og:description", content: "Three decades of architecting trust, governance and lasting corporate relationships." },
+      {
+        property: "og:description",
+        content:
+          "Three decades of architecting trust, governance and lasting corporate relationships.",
+      },
     ],
   }),
   component: Index,
@@ -45,13 +53,17 @@ function Index() {
             Est. 1996 · Hyderabad · India
           </div>
           <h1 className="font-display text-[clamp(3rem,9vw,9rem)] leading-[0.95] font-medium text-balance">
-            <SplitReveal as="span" className="block">Excellence</SplitReveal>
-            <SplitReveal as="span" delay={0.15} className="block italic text-foreground/80">Incorporated.</SplitReveal>
+            <SplitReveal as="span" className="block">
+              Excellence
+            </SplitReveal>
+            <SplitReveal as="span" delay={0.15} className="block italic text-foreground/80">
+              Incorporated.
+            </SplitReveal>
           </h1>
           <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
             <p className="lg:col-span-6 text-base lg:text-lg text-muted-foreground max-w-xl text-balance">
-              Architecting trust, governance and lasting corporate relationships
-              for India's most consequential companies — for over thirty years.
+              Architecting trust, governance and lasting corporate relationships for India's most
+              consequential companies — for over thirty years.
             </p>
             <div className="lg:col-span-6 flex flex-wrap gap-3 lg:justify-end">
               <Link
@@ -95,14 +107,14 @@ function Index() {
             </h2>
             <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-8 text-[15px] leading-relaxed text-muted-foreground">
               <p>
-                Established in 1996, R&amp;A Associates is an integrated Corporate Secretarial
-                &amp; Legal Services firm offering a one-stop solution for all corporate
-                compliances and legal requirements.
+                Established in 1996, R&amp;A Associates is an integrated Corporate Secretarial &amp;
+                Legal Services firm offering a one-stop solution for all corporate compliances and
+                legal requirements.
               </p>
               <p>
-                Headquartered in Hyderabad with branches in Gurgaon, Chennai and Mumbai,
-                the firm has stood at the forefront of the corporate legal services sector —
-                with a core team of over 150 years of collective experience.
+                Headquartered in Hyderabad with branches in Gurgaon, Chennai and Mumbai, the firm
+                has stood at the forefront of the corporate legal services sector — with a core team
+                of over 150 years of collective experience.
               </p>
             </div>
 
@@ -114,7 +126,9 @@ function Index() {
               ].map((s) => (
                 <div key={s.k} className="bg-background p-6">
                   <p className="font-display text-4xl">{s.k}</p>
-                  <p className="mt-2 text-xs uppercase tracking-[0.15em] text-muted-foreground">{s.v}</p>
+                  <p className="mt-2 text-xs uppercase tracking-[0.15em] text-muted-foreground">
+                    {s.v}
+                  </p>
                 </div>
               ))}
             </div>
@@ -126,8 +140,14 @@ function Index() {
       <section className="relative bg-[oklch(0.18_0.03_265)] text-[oklch(0.92_0.005_250)] py-28">
         <div className="mx-auto max-w-[1400px] px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-2 gap-16">
           {[
-            { k: "Our Mission", v: "To consistently deliver outstanding service to our clients, provide fulfilling careers and professional satisfaction to our people, and achieve financial success — so that we can grow and reward ourselves with prosperity." },
-            { k: "Our Vision", v: "To play a wider role in implementing robust control mechanisms that facilitate proper compliance — in accordance with the ever-changing regulations of this country." },
+            {
+              k: "Our Mission",
+              v: "To consistently deliver outstanding service to our clients, provide fulfilling careers and professional satisfaction to our people, and achieve financial success — so that we can grow and reward ourselves with prosperity.",
+            },
+            {
+              k: "Our Vision",
+              v: "To play a wider role in implementing robust control mechanisms that facilitate proper compliance — in accordance with the ever-changing regulations of this country.",
+            },
           ].map((b) => (
             <div key={b.k}>
               <p className="text-[10px] uppercase tracking-[0.3em] text-white/40 mb-6">{b.k}</p>
@@ -197,7 +217,9 @@ function Index() {
                 </div>
                 <div className="mt-5 flex items-start justify-between">
                   <div>
-                    <p className="text-[10px] uppercase tracking-[0.25em] text-muted-foreground">{p.role}</p>
+                    <p className="text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
+                      {p.role}
+                    </p>
                     <h3 className="font-display text-2xl mt-1">{p.name}</h3>
                   </div>
                   <ArrowUpRight className="h-4 w-4 mt-2 opacity-40 group-hover:opacity-100 transition-opacity" />
@@ -240,7 +262,10 @@ function Index() {
               { name: "Cognigix", logo: "/Partners/cognigix.png" },
               { name: "Connect India", logo: "/Partners/connectindia.png" },
               { name: "Hyundai", logo: "/Partners/hyundai.png" },
-              { name: "Manthan International School", logo: "/Partners/manthan-international-school.png" },
+              {
+                name: "Manthan International School",
+                logo: "/Partners/manthan-international-school.png",
+              },
               { name: "Medplus", logo: "/Partners/medplus.png" },
               { name: "My Home Group", logo: "/Partners/my-home-group.png" },
               { name: "NCL Group", logo: "/Partners/ncl-group.png" },
@@ -251,7 +276,10 @@ function Index() {
               { name: "T-Hub", logo: "/Partners/t-hub.png" },
               { name: "TV9", logo: "/Partners/tv9.png" },
             ].map((p) => (
-              <div key={p.name} className="flex items-center justify-center h-24 w-full -mx-8 -my-4 transition-transform duration-300 hover:scale-110 hover:z-10">
+              <div
+                key={p.name}
+                className="flex items-center justify-center h-24 w-full -mx-8 -my-4 transition-transform duration-300 hover:scale-110 hover:z-10"
+              >
                 <img
                   src={p.logo}
                   alt={`${p.name} logo`}

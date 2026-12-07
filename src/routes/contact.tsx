@@ -7,9 +7,15 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact — R&A Associates" },
-      { name: "description", content: "Initiate a confidential consultation with a senior partner at R&A Associates." },
+      {
+        name: "description",
+        content: "Initiate a confidential consultation with a senior partner at R&A Associates.",
+      },
       { property: "og:title", content: "Contact — R&A Associates" },
-      { property: "og:description", content: "Initiate a confidential consultation with a senior partner." },
+      {
+        property: "og:description",
+        content: "Initiate a confidential consultation with a senior partner.",
+      },
     ],
   }),
   component: Contact,
@@ -21,7 +27,9 @@ function Contact() {
   return (
     <SiteLayout>
       <section className="pt-32 lg:pt-40 pb-24 mx-auto max-w-[1400px] px-6 lg:px-10">
-        <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-6">— Initiate Consultation</p>
+        <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-6">
+          — Initiate Consultation
+        </p>
         <h1 className="font-display text-5xl lg:text-8xl leading-[1] text-balance max-w-4xl">
           A first conversation, <span className="italic text-foreground/70">in confidence.</span>
         </h1>
@@ -39,8 +47,14 @@ function Contact() {
               { id: "email", label: "Email", type: "email" },
               { id: "company", label: "Company" },
             ].map((f) => (
-              <div key={f.id} className="border-b border-border focus-within:border-foreground transition-colors">
-                <label htmlFor={f.id} className="block text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
+              <div
+                key={f.id}
+                className="border-b border-border focus-within:border-foreground transition-colors"
+              >
+                <label
+                  htmlFor={f.id}
+                  className="block text-[10px] uppercase tracking-[0.25em] text-muted-foreground"
+                >
                   {f.label}
                 </label>
                 <input
@@ -52,16 +66,32 @@ function Contact() {
               </div>
             ))}
             <div className="border-b border-border focus-within:border-foreground transition-colors">
-              <label htmlFor="msg" className="block text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
+              <label
+                htmlFor="msg"
+                className="block text-[10px] uppercase tracking-[0.25em] text-muted-foreground"
+              >
                 Briefly, the matter
               </label>
-              <textarea id="msg" rows={4} required className="w-full bg-transparent py-3 text-base focus:outline-none resize-none" />
+              <textarea
+                id="msg"
+                rows={4}
+                required
+                className="w-full bg-transparent py-3 text-base focus:outline-none resize-none"
+              />
             </div>
             <button
               type="submit"
               className="inline-flex items-center gap-2 bg-foreground text-background px-8 py-4 text-xs uppercase tracking-[0.2em] hover:gap-3 transition-all"
             >
-              {sent ? <>Received <Check className="h-4 w-4" /></> : <>Send Enquiry <ArrowRight className="h-4 w-4" /></>}
+              {sent ? (
+                <>
+                  Received <Check className="h-4 w-4" />
+                </>
+              ) : (
+                <>
+                  Send Enquiry <ArrowRight className="h-4 w-4" />
+                </>
+              )}
             </button>
           </form>
 

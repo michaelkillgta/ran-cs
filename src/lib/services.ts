@@ -1,7 +1,20 @@
 import {
-  Building2, ShieldCheck, Scale, ThumbsUp, FileSearch, FileText,
-  ArrowLeftRight, Layers, Users, FileBadge, TrendingUp, Landmark,
-  Briefcase, ClipboardCheck, HeartHandshake, type LucideIcon,
+  Building2,
+  ShieldCheck,
+  Scale,
+  ThumbsUp,
+  FileSearch,
+  FileText,
+  ArrowLeftRight,
+  Layers,
+  Users,
+  FileBadge,
+  TrendingUp,
+  Landmark,
+  Briefcase,
+  ClipboardCheck,
+  HeartHandshake,
+  type LucideIcon,
 } from "lucide-react";
 
 export type ServiceCategory = "Corporate Secretarial" | "Investments" | "Legal Representation";
